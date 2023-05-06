@@ -1,3 +1,5 @@
+# MixUtilities Developer Wiki
+
 Welcome to the MixUtilities developer page. Here is a rundown of the codebase organization, which is set up to align with standard Tauri project definitions:
 
 - `src/` contains the Next.js files which run the user interface.
